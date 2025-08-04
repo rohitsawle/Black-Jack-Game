@@ -1,0 +1,1 @@
+This Game is design on the black Jack Concept. Here I Use HTML, CSS and JavaScript Programming Languages.
